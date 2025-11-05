@@ -9,9 +9,11 @@ use App\Models\Division;
 use App\Models\Subject;
 use App\Models\Teacher;
 
+use Illuminate\Database\Eloquent\Factories\HasFactory;
 
 class SchoolClass extends Model
 {
+    use HasFactory;
     protected $table = 'classes';
 
     protected $fillable = [
